@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <!--
+        doas -su mylife.root
+
+        The game.  It is based on Perhaps Framework and does not contain a
+        copy of it.  Remove the ProjectReference below and this project no
+        longer sees the framework; remove this project from the solution
+        and the framework keeps building.
+    -->
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <RootNamespace>DoasRootOfMyLife</RootNamespace>
+        <AssemblyName>doas</AssemblyName>
+        <Description>doas -su mylife.root — an adventure game about a Silenter and an AI.</Description>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\PerhapsFramework\PerhapsFramework.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Content Include="texts\**\*" CopyToOutputDirectory="PreserveNewest" />
+    </ItemGroup>
+
+</Project>

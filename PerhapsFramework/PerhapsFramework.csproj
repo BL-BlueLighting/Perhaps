@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <!--
+        Perhaps Framework is a class library on purpose.
+
+        doas -su mylife.root lives in the sibling project and only holds a
+        ProjectReference to this one.  Nothing here references the game, so
+        this project can be lifted out of the solution and built alone.
+        Delete the game project, or delete that ProjectReference, and the
+        framework is already "unplugged".
+    -->
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <RootNamespace>Perhaps</RootNamespace>
+        <AssemblyName>PerhapsFramework</AssemblyName>
+        <Description>Perhaps Framework — a virtual system / terminal emulator framework.</Description>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="BouncyCastle.Cryptography" Version="2.6.2" />
+    </ItemGroup>
+
+</Project>
